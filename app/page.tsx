@@ -297,6 +297,42 @@ export default function Home() {
           pointer-events: none;
         }
         .favorite-card:hover::after { left: 200%; }
+
+        @keyframes caseforgeGlow {
+          0%, 100% { box-shadow: 0 0 24px rgba(34, 211, 238, .18), 0 0 50px rgba(99, 102, 241, .10); }
+          50% { box-shadow: 0 0 42px rgba(34, 211, 238, .34), 0 0 75px rgba(139, 92, 246, .20); }
+        }
+        @keyframes caseforgeFloat {
+          0%, 100% { transform: translateY(0) rotate(-3deg); }
+          50% { transform: translateY(-7px) rotate(3deg); }
+        }
+        @keyframes caseforgeShine {
+          0% { transform: translateX(-160%) skewX(-18deg); opacity: 0; }
+          25% { opacity: .8; }
+          75% { opacity: .8; }
+          100% { transform: translateX(260%) skewX(-18deg); opacity: 0; }
+        }
+        @keyframes caseforgeBorder {
+          0%, 100% { background-position: 0% 50%; }
+          50% { background-position: 100% 50%; }
+        }
+        @keyframes caseforgeDot {
+          0%, 100% { transform: translateY(0) scale(.8); opacity: .35; }
+          50% { transform: translateY(-11px) scale(1.35); opacity: 1; }
+        }
+        .caseforge-section { animation: caseforgeGlow 4s ease-in-out infinite; }
+        .caseforge-top-line { background: linear-gradient(90deg, transparent, #22d3ee, #6366f1, #a78bfa, transparent); background-size: 220% 100%; animation: caseforgeBorder 4s linear infinite; }
+        .caseforge-icon { display: inline-block; animation: caseforgeFloat 2.8s ease-in-out infinite; }
+        .caseforge-dot { animation: caseforgeDot 3.2s ease-in-out infinite; }
+        .caseforge-card { transition: transform .35s cubic-bezier(.2,.8,.2,1), border-color .35s, box-shadow .35s; }
+        .caseforge-card:hover { transform: translateY(-7px) scale(1.012); box-shadow: 0 18px 42px rgba(34,211,238,.16), 0 8px 22px rgba(99,102,241,.14); }
+        .caseforge-card::after { content: ''; position: absolute; inset: 0 auto 0 -45%; width: 35%; pointer-events: none; background: linear-gradient(110deg, transparent, rgba(255,255,255,.18), transparent); transform: skewX(-18deg); }
+        .caseforge-card:hover::after { animation: caseforgeShine 1s ease; }
+        @media (prefers-reduced-motion: reduce) {
+          .caseforge-section, .caseforge-top-line, .caseforge-icon, .caseforge-dot { animation: none !important; }
+          .caseforge-card, .caseforge-card:hover { transition: none; transform: none; }
+        }
+
       `}</style>
 
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "Organization", "name": "Velora", "url": "https://velora.dev", "logo": "https://velora.dev/logo.png", "founder": { "@type": "Person", "name": "Ravish Chandra Yadav" }, "description": "Velora — Digital Product Lab by Ravish Chandra Yadav. We engineer fast, SEO & AdSense-ready tools, boilerplates, SaaS, websites & apps on Next.js + Cloudflare. Creators of Lorem Pro Tool (26+ Free Tools), ImgBazar & Bazaru.", "email": "hello@velora.dev" }) }} />
@@ -624,6 +660,47 @@ export default function Home() {
               <span className="relative z-10 bg-purple-500 text-white text-[8px] font-black px-1.5 py-0.5 rounded-full bazaru-badge-pulse hidden sm:block">HOT</span>
               <span className="relative z-10 opacity-40 group-hover:opacity-100 group-hover:translate-x-1 transition-all text-purple-500">→</span>
             </a>
+          </div>
+        </div>
+      </section>
+
+      {/* ===== NEW SECTION 3: CASEFORGE PRO ===== */}
+      <section className="max-w-[800px] mx-auto px-4 pb-10 -mt-5">
+        <div className={`caseforge-section relative border-2 rounded-[24px] p-5 md:p-7 overflow-hidden ${isDark ? "bg-gradient-to-br from-[#081923] via-[#111827] to-[#17132B] border-cyan-400/30" : "bg-gradient-to-br from-cyan-50 via-white to-violet-50 border-cyan-500/30"}`}>
+          <div className="absolute top-0 left-0 right-0 h-[3px] caseforge-top-line" />
+          <div className="absolute inset-0 pointer-events-none rounded-[24px]" style={{background: "radial-gradient(circle at 18% 18%, rgba(34,211,238,.15), transparent 42%), radial-gradient(circle at 88% 82%, rgba(139,92,246,.16), transparent 45%)"}} />
+          <div className="absolute top-7 right-12 w-2 h-2 rounded-full bg-cyan-300 caseforge-dot" />
+          <div className="absolute bottom-10 right-24 w-1.5 h-1.5 rounded-full bg-violet-400 caseforge-dot" style={{animationDelay: "1s"}} />
+          <div className="absolute top-1/2 right-7 w-1 h-1 rounded-full bg-sky-300 caseforge-dot" style={{animationDelay: ".5s"}} />
+
+          <div className="relative z-10">
+            <div className="flex items-center gap-3 mb-4">
+              <div className="w-1.5 h-10 rounded-full bg-gradient-to-b from-cyan-300 to-violet-500" />
+              <div className="min-w-0">
+                <h3 className="font-extrabold text-[15px] md:text-[17px] bg-gradient-to-r from-cyan-300 via-sky-400 to-violet-400 bg-clip-text text-transparent">⚡ Developer Toolkit / SaaS Product</h3>
+                <p className={`text-[10px] md:text-[11px] ${isDark ? "text-white/45" : "text-black/45"}`}>Discover CaseForge Pro — Built for modern workflows</p>
+              </div>
+              <div className="ml-auto flex flex-col items-end gap-1.5 shrink-0">
+                <span className="text-[9px] font-black tracking-wider px-2.5 py-1 rounded-full bg-gradient-to-r from-cyan-400 to-blue-500 text-slate-950 shadow-lg shadow-cyan-500/20">NEW</span>
+                <span className="text-[8px] font-bold tracking-wider px-2 py-0.5 rounded-full border border-violet-400/40 text-violet-400">PRO</span>
+              </div>
+            </div>
+
+            <a href="https://caseforge-pro.vercel.app/" target="_blank" rel="noopener noreferrer"
+              className={`caseforge-card group relative border-2 rounded-2xl px-4 py-4 md:px-5 md:py-5 flex items-center gap-3 md:gap-4 overflow-hidden ${isDark ? "bg-slate-950/55 border-cyan-400/20 hover:border-cyan-300/70" : "bg-white/80 border-cyan-500/20 hover:border-cyan-500/70"}`}>
+              <div className="absolute inset-0 pointer-events-none" style={{background: "linear-gradient(110deg, transparent 10%, rgba(34,211,238,.055) 50%, transparent 90%)"}} />
+              <div className="caseforge-icon relative z-10 shrink-0 w-12 h-12 md:w-14 md:h-14 rounded-2xl flex items-center justify-center text-[27px] md:text-[31px] bg-gradient-to-br from-cyan-400/20 to-violet-500/25 border border-cyan-300/25 shadow-lg shadow-cyan-500/10">⌘</div>
+              <div className="relative z-10 flex-1 min-w-0">
+                <div className={`font-black text-[14px] md:text-[16px] ${isDark ? "text-white" : "text-slate-900"} group-hover:text-cyan-400 transition-colors`}>CaseForge Pro</div>
+                <div className={`text-[10px] md:text-[11px] font-medium mt-1 leading-relaxed ${isDark ? "text-white/55" : "text-slate-600"}`}>Explore the product, discover its features, and launch the CaseForge Pro experience.</div>
+                <div className="flex flex-wrap gap-1.5 mt-2.5">
+                  <span className="text-[8px] font-bold px-2 py-1 rounded-full bg-cyan-400/10 text-cyan-400 border border-cyan-400/20">SMART WORKFLOW</span>
+                  <span className="text-[8px] font-bold px-2 py-1 rounded-full bg-violet-400/10 text-violet-400 border border-violet-400/20">WEB APP</span>
+                </div>
+              </div>
+              <span className="relative z-10 shrink-0 w-9 h-9 rounded-full flex items-center justify-center bg-gradient-to-br from-cyan-400 to-blue-500 text-slate-950 text-lg font-black shadow-lg shadow-cyan-500/20 group-hover:translate-x-1 transition-transform">↗</span>
+            </a>
+            <p className={`text-center text-[9px] mt-3 tracking-wide ${isDark ? "text-white/30" : "text-slate-500"}`}>Tap the card to visit CaseForge Pro in a new tab</p>
           </div>
         </div>
       </section>
