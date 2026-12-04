@@ -627,7 +627,44 @@ export default function Home() {
           </div>
         </div>
       </section>
+{/* ===== NEW SECTION 3: CASEFORGE PRO ===== */}
+<section className="max-w-[800px] mx-auto px-4 pb-10">
+  <div className={`relative border-2 rounded-[24px] p-5 md:p-7 overflow-hidden ${isDark ? "bg-gradient-to-br from-[#0F1A1C] via-[#15151F] to-[#0F1A1C] border-cyan-500/30" : "bg-gradient-to-br from-cyan-50/70 via-white to-blue-50/50 border-cyan-500/30"}`}>
+    <div className="absolute top-0 left-0 right-0 h-[3px] bg-gradient-to-r from-transparent via-cyan-400 to-transparent" />
+    <div className="absolute inset-0 pointer-events-none rounded-[24px]" style={{ background: "radial-gradient(circle at 25% 20%, rgba(34,211,238,0.18), transparent 55%), radial-gradient(circle at 75% 80%, rgba(59,130,246,0.12), transparent 55%)" }} />
 
+    <div className="relative z-10">
+      <div className="flex items-center gap-3 mb-4">
+        <div className="w-1.5 h-[32px] rounded-full bg-gradient-to-b from-cyan-400 to-blue-600" />
+        <div>
+          <h3 className="font-extrabold text-[15px] md:text-[17px] bg-gradient-to-r from-cyan-400 to-blue-500 bg-clip-text text-transparent">🔠 CaseForge Pro - Case Converter</h3>
+          <p className={`text-[10px] md:text-[11px] ${isDark ? "text-white/40" : "text-black/40"}`}>By Velora — UPPER, lower, Title, Sentence Case In 1 Click</p>
+        </div>
+        <div className="ml-auto">
+          <span className="text-[10px] font-black px-2.5 py-1 rounded-full bg-gradient-to-r from-cyan-500 to-blue-600 text-white animate-pulse">NEW</span>
+        </div>
+      </div>
+
+      <a href="https://caseforge-pro.vercel.app/" target="_blank" rel="noopener noreferrer"
+        className={`group relative border-2 rounded-xl px-4 py-4 flex items-center gap-3 overflow-hidden transition-all duration-300 hover:-translate-y-1 hover:scale-[1.02] ${isDark ? "bg-[#1E1E2A]/90 border-cyan-500/20 hover:border-cyan-500" : "bg-white/90 border-cyan-500/20 hover:border-cyan-500"}`}>
+        <div className="relative z-10 text-[32px]">🔠</div>
+        <div className="relative z-10 flex-1 min-w-0">
+          <div className={`font-black text-[13px] md:text-[14px] ${isDark ? "text-white" : "text-black"} group-hover:text-cyan-400 transition-colors`}>CaseForge Pro — Smart Case Converter</div>
+          <div className={`text-[10px] md:text-[11px] font-medium mt-0.5 leading-tight ${isDark ? "text-white/50" : "text-black/50"}`}>Convert any text to UPPER, lower, Title, Sentence & Camel Case. Free, fast, no login.</div>
+        </div>
+        <span className="relative z-10 bg-cyan-500 text-white text-[8px] font-black px-1.5 py-0.5 rounded-full hidden sm:block">HOT</span>
+        <span className="relative z-10 opacity-40 group-hover:opacity-100 group-hover:translate-x-1 transition-all text-cyan-500">→</span>
+      </a>
+
+      <div className="flex flex-wrap gap-2 mt-4">
+        {['UPPERCASE', 'lowercase', 'Title Case', 'Sentence case'].map((t) => (
+          <span key={t} className={`text-[10px] font-bold px-3 py-1 rounded-full border ${isDark ? "bg-black/30 border-cyan-500/30 text-cyan-300" : "bg-cyan-50 border-cyan-200 text-cyan-700"}`}>{t}</span>
+        ))}
+      </div>
+    </div>
+  </div>
+</section>
+      
       <section id="products-2" className="max-w-[700px] mx-auto px-4 pb-10">
         <p className="text-[#FF7A1A] font-bold tracking-[0.15em] text-[12px]">FAVOURITE PICKS</p>
         <p className={`text-[10px] tracking-[0.3em] mb-5 ${isDark ? "text-white/40" : "text-black/40"}`}>— MORE FAVOURITE TOOLS</p>
