@@ -610,7 +610,7 @@ export default function Home() {
               </div>
             </div>
 
-            <a href="https://bazaru.pages.dev" target="_blank" rel="noopener noreferrer"
+            <a href="https://bazaru.run4ravish.workers.dev/" target="_blank" rel="noopener noreferrer"
               className={`bazaru-card group relative border-2 rounded-xl px-4 py-4 flex items-center gap-3 overflow-hidden transition-all duration-300 ${isDark ? "bg-[#1E1E2A]/90 border-purple-500/20 hover:border-purple-500" : "bg-white/90 border-purple-500/20 hover:border-purple-500"}`}>
               <div className="absolute inset-0 bazaru-shine pointer-events-none" />
               <div className="relative z-10 text-[32px] bazaru-icon-bounce">🛍️</div>
