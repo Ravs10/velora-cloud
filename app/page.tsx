@@ -393,7 +393,7 @@ export default function Home() {
         </header>
         {menuOpen && (
           <div className={`md:hidden max-w-[1100px] mx-auto mt-3 border rounded-xl p-4 flex flex-col gap-3 ${isDark ? "bg-[#14141F] border-white/10" : "bg-white border-black/10"}`}>
-            <a href="/boilerplates" className="text-left py-2.5 text-[14px] font-black text-[#FF7A1A]">Boilerplates</a>
+            <a href="/boilerplates" className="boiler-menu-btn text-left py-2.5 text-[14px] font-black text-white px-3 rounded-lg text-center">🚀 Boilerplates - Launch SaaS in 48H</a>
             <a href={ERP_URL} target="_blank" rel="noopener noreferrer" className="erp-menu-btn text-left py-2.5 text-[14px] font-black bg-gradient-to-r from-emerald-500 to-amber-500 text-black px-3 rounded-lg text-center">📒 ERP - Bahi-Khata ₹999/- per month</a>
             <a href="https://lorem-pro-tool.run4ravish.workers.dev/write-for-us" target="_blank" rel="noopener noreferrer" className="text-left py-2.5 text-[14px] font-black bg-emerald-500 text-black px-3 rounded-lg text-center">✍️ Write For Us - FREE DoFollow Link</a>
             {["About","Contact","Disclaimer","Privacy Policy"].map(l=>(
