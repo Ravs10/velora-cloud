@@ -501,9 +501,9 @@ export default function Home() {
             <a href={`https://wa.me/${WHATSAPP_NUMBER}?text=Hi%20Ravish,%20I%20want%20a%20Custom%20Enterprise%20Project%20-%20Rs.49999%2B%20Plan`} target="_blank" rel="noopener noreferrer" className="mt-5 block text-center bg-purple-500 text-white font-black py-3 rounded-full hover:bg-purple-400 transition">Discuss Project →</a>
           </div>
         </div>
-        <a href={ERP_URL} target="_blank" rel="noopener noreferrer" className="erp-menu-btn mt-5 flex flex-col sm:flex-row items-center justify-center gap-1 sm:gap-3 text-center bg-gradient-to-r from-emerald-500 to-amber-500 text-black font-black py-4 px-5 rounded-[20px]">
-          <span>📒 Bahi-Khata ERP - Full Dukaan Software</span>
-          <span className="bg-black text-white px-3 py-1 rounded-full text-[13px]">₹999/- per month →</span>
+        <a href={ERP_URL} target="_blank" rel="noopener noreferrer" className="erp-menu-btn mt-5 flex flex-row items-center justify-center gap-2 sm:gap-3 text-center bg-gradient-to-r from-emerald-500 to-amber-500 text-black font-black py-4 px-3 sm:px-5 rounded-[20px]">
+          <span className="whitespace-nowrap text-[12.5px] sm:text-[16px]">📒 Bahi-Khata ERP - Dukaan Software</span>
+          <span className="whitespace-nowrap bg-black text-white px-2.5 sm:px-3 py-1 rounded-full text-[11px] sm:text-[13px]">₹999/- per month →</span>
         </a>
         <p className="text-center text-[11px] text-white/40 mt-4">⚡ Work Starts With 50% Advance • Remaining Payment After Completion • Price May Vary Based On Requirements</p>
       </section>
