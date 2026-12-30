@@ -377,7 +377,7 @@ export default function Home() {
             <img src={isDark ? "/velora-text.png" : "/velora-white-text-logo.png"} alt="VELORA" className="h-[32px] md:h-[40px] object-contain" />
           </div>
           <nav className="hidden md:flex items-center gap-4 text-[13px] font-medium">
-            <a href="/boilerplates" className="text-[#FF7A1A] font-black">Boilerplates</a>
+            <a href="/boilerplates" className="boiler-menu-btn text-white px-3 py-1.5 rounded-full font-black text-[12px] whitespace-nowrap">🚀 Boilerplates</a>
             <a href={ERP_URL} target="_blank" rel="noopener noreferrer" className="erp-menu-btn bg-gradient-to-r from-emerald-500 to-amber-500 text-black px-3 py-1.5 rounded-full font-black text-[12px] whitespace-nowrap">📒 ERP ₹999/- per month</a>
             <a href="https://lorem-pro-tool.run4ravish.workers.dev/write-for-us" target="_blank" rel="noopener noreferrer" className="bg-emerald-500 text-black px-3 py-1.5 rounded-full font-black text-[12px] hover:bg-emerald-400 hover:scale-105 transition-all shadow-[0_0_15px_rgba(16,185,129,0.5)] whitespace-nowrap">✍️ Write For Us - FREE DoFollow</a>
             {["About","Contact","Disclaimer","Privacy"].map(l=>(
