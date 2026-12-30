@@ -356,6 +356,16 @@ export default function Home() {
         .erp-ledger-row { animation: erpRow 2.8s ease-in-out infinite; }
         .erp-chip { transition: all .3s; }
         .erp-chip:hover { transform: translateY(-3px) scale(1.07); background: #10b981; color: #000; border-color: #10b981; }
+                @keyframes boilerMenu {
+          0%, 100% { box-shadow: 0 0 10px rgba(255,122,26,0.55); transform: scale(1); background-position: 0% 50%; }
+          50% { box-shadow: 0 0 26px rgba(168,85,247,0.95); transform: scale(1.06); background-position: 100% 50%; }
+        }
+        .boiler-menu-btn {
+          background: linear-gradient(90deg, #FF7A1A, #ff3c00, #a855f7, #FF7A1A);
+          background-size: 250% 100%;
+          animation: boilerMenu 2.4s ease-in-out infinite;
+        }
+        .boiler-menu-btn:hover { animation-play-state: paused; transform: scale(1.12); }
       `}</style>
 
       <div className="w-full pt-4 px-3 md:px-0">
