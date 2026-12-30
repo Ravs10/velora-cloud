@@ -2,6 +2,7 @@
 import { useState, useRef } from "react";
 
 const TOOLS_BASE = "https://lorem-pro-tool.run4ravish.workers.dev";
+const ERP_URL = "https://bahi-khata.run4ravish.workers.dev";
 const WHATSAPP_NUMBER = "918299746179";
 
 export default function Home() {
@@ -94,14 +95,15 @@ export default function Home() {
   ];
 
   const faqs = [
-    { q: "What is Velora and what does it build?", a: "Velora is a Digital Product Lab founded by Ravish Chandra Yadav. We engineer fast, SEO & AdSense-ready tools, boilerplates, SaaS, websites & apps on Next.js + Cloudflare. We are creators of Lorem Pro Tool (26+ Free Tools), ImgBazar (Free Image Hosting) & Bazaru (E-commerce). From tools websites to full SaaS, AI automation & high-converting websites, we ship in 7 days, not months." },
+    { q: "What is Velora and what does it build?", a: "Velora is a Digital Product Lab founded by Ravish Chandra Yadav. We engineer fast, SEO & AdSense-ready tools, boilerplates, SaaS, websites, apps, ERP software & automation systems on Next.js + Cloudflare. We are creators of Bahi-Khata ERP (Full Dukaan Software, ₹999/- per month), Lorem Pro Tool (26+ Free Tools), ImgBazar (Free Image Hosting) & Bazaru (E-commerce). From tools websites to full SaaS, ERP, AI automation & high-converting websites, we ship in 7 days, not months." },
+    { q: "What is Bahi-Khata ERP? What is its price?", a: "Bahi-Khata is a full Dukaan ERP by Velora - Tumhari Dukaan Ki Nayi Bahi. Billing with Cash, UPI QR & Udhaar, Credit Ledger, Stock with Low Stock Alert, Supplier Purchase, Kharcha, Monthly Profit automatic, Cash Milan, Multi Shop, Manager & Staff with Owner Approval, Stock Transfer, Backup, Trash & Restore. Price is only ₹999/- per month. Open bahi-khata.run4ravish.workers.dev and start your free trial." },
     { q: "How can I use Lorem Pro Tool for my Blogger website?", a: "Just open any tool, paste your content, and get results instantly. For Blogger, use Word Counter for post length, Case Converter for titles, Character Counter to keep meta description under 160 chars, Fancy Text for stylish headings, Slug Generator for SEO-friendly URLs, and Password Generator for secure admin. All tools work in browser, no data saved, 100% free." },
-    { q: "Are Velora tools free to use?", a: "Yes, all 26+ tools in Lorem Pro Tool suite are 100% free. No login, no watermark, no limit. We also build premium SaaS boilerplate, ImgBazar image hosting and Bazaru e-commerce for founders which will have paid plans." },
+    { q: "Are Velora tools free to use?", a: "Yes, all 26+ tools in Lorem Pro Tool suite are 100% free. No login, no watermark, no limit. Bahi-Khata ERP is a paid product at ₹999/- per month with free trial. We also build premium SaaS boilerplate, ImgBazar image hosting and Bazaru e-commerce for founders which will have paid plans." },
     { q: "What is ImgBazar? How to upload image and get link?", a: "ImgBazar is a free image hosting tool by Velora, built on Cloudflare R2 + Pages. Just open ImgBazar, upload your photo without login, and you get Direct Link, HTML Code & Markdown Link instantly. You can use that link in Blogger, Bazaru product images, WordPress, or anywhere. No ads on image, unlimited bandwidth, image never expires." },
     { q: "What is Bazaru?", a: "Bazaru is an online shopping e-commerce website by Velora. Sellers can add products with ImgBazar image links, manage orders, and sell directly. It is fast, mobile-friendly and built on Next.js + Supabase + Cloudflare for best speed and SEO." },
-    { q: "Can I hire Velora for a custom project?", a: "Absolutely. We are available for new projects. Whether you need custom Blogger tools, a Next.js website, a tools website like Lorem Pro Tool, an image hosting site like ImgBazar, a web app, or a SaaS MVP — click WhatsApp Me or Email Me. We reply within 2 hours and keep everything confidential. Work starts with 50% advance." },
-    { q: "How much does a website cost at Velora?", a: "Clear pricing: Landing Page ₹4,999 onwards, Tools Website ₹14,999 onwards (like Lorem Pro Tool - 26+ tools, AdSense Ready), Full SaaS / Web App ₹29,999 onwards, Custom / Enterprise ₹49,999+. No hidden charges. Price may vary based on requirements." },
-    { q: "Who is the founder of Velora?", a: "Ravish Chandra Yadav is the founder of Velora. He is an AI Product Builder and Full-Stack Developer specializing in Next.js, Cloudflare Workers, Cloudflare Pages, R2, Vercel, Supabase, and AI automation. He built Lorem Pro Tool, ImgBazar and Bazaru." },
+    { q: "Can I hire Velora for a custom project?", a: "Absolutely. We are available for new projects. Whether you need ERP software like Bahi-Khata, automation system, custom Blogger tools, a Next.js website, a tools website like Lorem Pro Tool, an image hosting site like ImgBazar, a web app, or a SaaS MVP — click WhatsApp Me or Email Me. We reply within 2 hours and keep everything confidential. Work starts with 50% advance." },
+    { q: "How much does a website cost at Velora?", a: "Clear pricing: Landing Page ₹4,999 onwards, Tools Website ₹14,999 onwards (like Lorem Pro Tool - 26+ tools, AdSense Ready), Full SaaS / Web App ₹29,999 onwards, Custom / Enterprise ₹49,999+. Bahi-Khata ERP is ₹999/- per month. No hidden charges. Price may vary based on requirements." },
+    { q: "Who is the founder of Velora?", a: "Ravish Chandra Yadav is the founder of Velora. He is an AI Product Builder and Full-Stack Developer specializing in Next.js, Cloudflare Workers, Cloudflare Pages, R2, Vercel, Supabase, ERP software and AI automation. He built Bahi-Khata ERP, Lorem Pro Tool, ImgBazar and Bazaru." },
   ];
 
   return (
@@ -205,6 +207,42 @@ export default function Home() {
           50% { transform: rotate(8deg) scale(1.22); }
         }
 
+        @keyframes erpGlow {
+          0%, 100% { box-shadow: 0 0 25px rgba(16,185,129,0.30), inset 0 0 25px rgba(245,158,11,0.06); }
+          50% { box-shadow: 0 0 60px rgba(16,185,129,0.65), 0 0 90px rgba(245,158,11,0.25), inset 0 0 45px rgba(245,158,11,0.14); }
+        }
+        @keyframes erpFloat {
+          0%, 100% { transform: translateY(0); }
+          50% { transform: translateY(-5px); }
+        }
+        @keyframes erpBook {
+          0%, 100% { transform: rotate(-5deg) scale(1); }
+          50% { transform: rotate(5deg) scale(1.14); }
+        }
+        @keyframes erpShine {
+          0% { transform: translateX(-160%) skewX(-18deg); opacity: 0; }
+          20% { opacity: 1; }
+          80% { opacity: 1; }
+          100% { transform: translateX(220%) skewX(-18deg); opacity: 0; }
+        }
+        @keyframes erpBadge {
+          0%, 100% { transform: scale(1); box-shadow: 0 0 10px rgba(245,158,11,0.6); }
+          50% { transform: scale(1.14); box-shadow: 0 0 24px rgba(245,158,11,1); }
+        }
+        @keyframes erpCoin {
+          0%, 100% { transform: translateY(0) rotate(0); opacity: 0.45; }
+          50% { transform: translateY(-14px) rotate(200deg); opacity: 1; }
+        }
+        @keyframes erpMenu {
+          0%, 100% { box-shadow: 0 0 10px rgba(16,185,129,0.55); transform: scale(1); }
+          50% { box-shadow: 0 0 24px rgba(245,158,11,0.95); transform: scale(1.06); }
+        }
+        @keyframes erpRow {
+          0% { opacity: 0.35; transform: translateX(0); }
+          50% { opacity: 1; transform: translateX(4px); }
+          100% { opacity: 0.35; transform: translateX(0); }
+        }
+
         .animate-small-live{animation:smallPulse 2s infinite}
         .velora-glow{animation:veloraGlow 1.8s ease-in-out infinite}
         .velora-float{animation:veloraFloat 2.5s ease-in-out infinite}
@@ -297,6 +335,27 @@ export default function Home() {
           pointer-events: none;
         }
         .favorite-card:hover::after { left: 200%; }
+
+        .erp-section { animation: erpGlow 4s ease-in-out infinite; }
+        .erp-card { animation: erpFloat 3.4s ease-in-out infinite; transition: all .35s cubic-bezier(.4,0,.2,1); }
+        .erp-card:hover { animation-play-state: paused; transform: translateY(-6px) scale(1.025); border-color: #10b981; }
+        .erp-book { animation: erpBook 2.2s ease-in-out infinite; display: inline-block; }
+        .erp-badge { animation: erpBadge 1.6s ease-in-out infinite; }
+        .erp-coin { animation: erpCoin 3.6s ease-in-out infinite; }
+        .erp-menu-btn { animation: erpMenu 2s ease-in-out infinite; }
+        .erp-menu-btn:hover { animation-play-state: paused; transform: scale(1.12); }
+        .erp-shine {
+          background: linear-gradient(120deg, transparent 30%, rgba(245,158,11,0.35) 50%, transparent 70%);
+          animation: erpShine 3.2s ease-in-out infinite;
+        }
+        .erp-top-line {
+          background: linear-gradient(90deg, transparent, #10b981, #f59e0b, #10b981, transparent);
+          background-size: 200% 100%;
+          animation: seoBarFlow 3s linear infinite;
+        }
+        .erp-ledger-row { animation: erpRow 2.8s ease-in-out infinite; }
+        .erp-chip { transition: all .3s; }
+        .erp-chip:hover { transform: translateY(-3px) scale(1.07); background: #10b981; color: #000; border-color: #10b981; }
       `}</style>
 
       <div className="w-full pt-4 px-3 md:px-0">
@@ -309,6 +368,7 @@ export default function Home() {
           </div>
           <nav className="hidden md:flex items-center gap-4 text-[13px] font-medium">
             <a href="/boilerplates" className="text-[#FF7A1A] font-black">Boilerplates</a>
+            <a href={ERP_URL} target="_blank" rel="noopener noreferrer" className="erp-menu-btn bg-gradient-to-r from-emerald-500 to-amber-500 text-black px-3 py-1.5 rounded-full font-black text-[12px] whitespace-nowrap">📒 ERP ₹999/- per month</a>
             <a href="https://lorem-pro-tool.run4ravish.workers.dev/write-for-us" target="_blank" rel="noopener noreferrer" className="bg-emerald-500 text-black px-3 py-1.5 rounded-full font-black text-[12px] hover:bg-emerald-400 hover:scale-105 transition-all shadow-[0_0_15px_rgba(16,185,129,0.5)] whitespace-nowrap">✍️ Write For Us - FREE DoFollow</a>
             {["About","Contact","Disclaimer","Privacy"].map(l=>(
               <button key={l} onClick={()=>setActiveModal(l)} className={`${isDark ? "text-white/60 hover:text-[#FF7A1A]" : "text-black/60 hover:text-[#FF7A1A]"}`}>{l}</button>
@@ -324,6 +384,7 @@ export default function Home() {
         {menuOpen && (
           <div className={`md:hidden max-w-[1100px] mx-auto mt-3 border rounded-xl p-4 flex flex-col gap-3 ${isDark ? "bg-[#14141F] border-white/10" : "bg-white border-black/10"}`}>
             <a href="/boilerplates" className="text-left py-2.5 text-[14px] font-black text-[#FF7A1A]">Boilerplates</a>
+            <a href={ERP_URL} target="_blank" rel="noopener noreferrer" className="erp-menu-btn text-left py-2.5 text-[14px] font-black bg-gradient-to-r from-emerald-500 to-amber-500 text-black px-3 rounded-lg text-center">📒 ERP - Bahi-Khata ₹999/- per month</a>
             <a href="https://lorem-pro-tool.run4ravish.workers.dev/write-for-us" target="_blank" rel="noopener noreferrer" className="text-left py-2.5 text-[14px] font-black bg-emerald-500 text-black px-3 rounded-lg text-center">✍️ Write For Us - FREE DoFollow Link</a>
             {["About","Contact","Disclaimer","Privacy Policy"].map(l=>(
               <button key={l} onClick={()=>{setActiveModal(l); setMenuOpen(false)}} className={`text-left py-2.5 text-[14px] ${isDark ? "text-white/70" : "text-black/70"}`}>{l}</button>
@@ -334,14 +395,14 @@ export default function Home() {
 
       <section className="relative max-w-[1100px] mx-auto text-center pt-12 md:pt-20 pb-8 px-4">
         <h1 className="text-[36px] sm:text-[42px] md:text-[68px] font-extrabold leading-[0.95]">Got an Idea?<br/><span className="text-[#FF7A1A]">Let&apos;s Build It.</span></h1>
-        <p className={`mt-5 max-w-[520px] mx-auto text-[14px] md:text-[15px] px-2 ${isDark ? "text-white/60" : "text-black/60"}`}>Velora is a Digital Product Lab by Ravish Chandra Yadav. We engineer fast, SEO & AdSense-ready tools, boilerplates, SaaS, websites & apps on Next.js + Cloudflare. Creators of Lorem Pro Tool (26+ Free Tools), ImgBazar & Bazaru.</p>
+        <p className={`mt-5 max-w-[520px] mx-auto text-[14px] md:text-[15px] px-2 ${isDark ? "text-white/60" : "text-black/60"}`}>Velora is a Digital Product Lab by Ravish Chandra Yadav. We engineer fast, SEO & AdSense-ready tools, boilerplates, SaaS, ERP, automation, websites & apps on Next.js + Cloudflare. Creators of Bahi-Khata ERP (₹999/- per month), Lorem Pro Tool (26+ Free Tools), ImgBazar & Bazaru.</p>
         <div className="mt-8 flex flex-col items-center gap-3">
           <a href="#contact" className="w-[280px] max-w-[90vw] px-8 py-3.5 bg-[#FF7A1A] text-white font-bold rounded-xl">Start a Project →</a>
+          <a href="#erp" className="erp-menu-btn w-[280px] max-w-[90vw] px-8 py-3 bg-gradient-to-r from-emerald-500 to-amber-500 text-black font-black rounded-xl">📒 Bahi-Khata ERP ₹999/- per month</a>
           <a href="#products" className={`w-[280px] max-w-[90vw] px-8 py-3 border rounded-xl ${isDark ? "border-[#FF7A1A]/40 text-[#FF7A1A]" : "border-[#FF7A1A]/40 text-[#FF7A1A] bg-white"}`}>View Our Work</a>
         </div>
       </section>
-
-      {/* WRITE FOR US - DOFOLLOW BANNER (UNCHANGED - Green animation preserved) */}
+            {/* WRITE FOR US - DOFOLLOW BANNER (UNCHANGED - Green animation preserved) */}
       <section className="max-w-[1100px] mx-auto px-4 mt-2 mb-2">
         <a 
           href="https://lorem-pro-tool.run4ravish.workers.dev/write-for-us" 
@@ -430,6 +491,10 @@ export default function Home() {
             <a href={`https://wa.me/${WHATSAPP_NUMBER}?text=Hi%20Ravish,%20I%20want%20a%20Custom%20Enterprise%20Project%20-%20Rs.49999%2B%20Plan`} target="_blank" rel="noopener noreferrer" className="mt-5 block text-center bg-purple-500 text-white font-black py-3 rounded-full hover:bg-purple-400 transition">Discuss Project →</a>
           </div>
         </div>
+        <a href={ERP_URL} target="_blank" rel="noopener noreferrer" className="erp-menu-btn mt-5 flex flex-col sm:flex-row items-center justify-center gap-1 sm:gap-3 text-center bg-gradient-to-r from-emerald-500 to-amber-500 text-black font-black py-4 px-5 rounded-[20px]">
+          <span>📒 Bahi-Khata ERP - Full Dukaan Software</span>
+          <span className="bg-black text-white px-3 py-1 rounded-full text-[13px]">₹999/- per month →</span>
+        </a>
         <p className="text-center text-[11px] text-white/40 mt-4">⚡ Work Starts With 50% Advance • Remaining Payment After Completion • Price May Vary Based On Requirements</p>
       </section>
 
@@ -440,14 +505,16 @@ export default function Home() {
               <div className="text-center md:text-left">
                 <div className="inline-flex items-center justify-center gap-2 bg-black text-white px-4 py-1.5 rounded-full text-xs font-black tracking-widest mb-4"><span className="w-2 h-2 bg-green-400 rounded-full animate-pulse"></span>AVAILABLE FOR NEW PROJECTS</div>
                 <h2 className="text-4xl md:text-5xl font-black leading-[0.9] text-black">Got an Idea? <br /><span className="text-white">Let&apos;s Build It.</span></h2>
-                <p className="text-black/90 font-medium mt-4 text-[15px] leading-relaxed"><b>VELORA</b> doesn&apos;t just build apps. <b>VELORA</b> builds <b>money-making tools, high-converting websites, SaaS & automation systems</b> that save time & make you money.</p>
+                <p className="text-black/90 font-medium mt-4 text-[15px] leading-relaxed"><b>VELORA</b> doesn&apos;t just build apps. <b>VELORA</b> builds <b>ERP software, automation systems, money-making tools, high-converting websites & SaaS</b> that save time & make you money.</p>
                 <div className="flex flex-wrap gap-2 mt-5 justify-center md:justify-start">
-                  {['Custom Tools', 'Websites', 'Web Apps', 'Mobile Apps', 'SaaS', 'AI Tools', 'SaaS Boilerplate'].map((t) => (<span key={t} className="bg-black text-white px-3 py-1 rounded-full text-xs font-bold border border-white/10 hover:bg-white hover:text-black hover:scale-105 transition-all cursor-default">{t}</span>))}
+                  {['ERP Software', 'Automation', 'Custom Tools', 'Websites', 'Web Apps', 'Mobile Apps', 'SaaS', 'AI Tools', 'SaaS Boilerplate'].map((t) => (<span key={t} className="bg-black text-white px-3 py-1 rounded-full text-xs font-bold border border-white/10 hover:bg-white hover:text-black hover:scale-105 transition-all cursor-default">{t}</span>))}
                 </div>
               </div>
               <div className="bg-black rounded-[24px] p-7 border border-white/10 shadow-2xl">
                 <h3 className="text-xl font-black text-white flex items-center gap-2">What VELORA Can Do For You 👇</h3>
                 <ul className="mt-4 space-y-3 text-sm text-zinc-300">
+                  <li className="flex gap-3"><span className="text-orange-500">✓</span><span><b className="text-white">ERP Software</b> — Like Bahi-Khata, Full Dukaan ERP at ₹999/- per month</span></li>
+                  <li className="flex gap-3"><span className="text-orange-500">✓</span><span><b className="text-white">Automation Systems</b> — AI, WhatsApp & Workflow Automation that saves hours daily</span></li>
                   <li className="flex gap-3"><span className="text-orange-500">✓</span><span><b className="text-white">Custom Business Tools</b> — Like Lorem Pro - 26+ Tools Suite</span></li>
                   <li className="flex gap-3"><span className="text-orange-500">✓</span><span><b className="text-white">Lightning Fast Websites</b> — Next.js, SEO Ready</span></li>
                   <li className="flex gap-3"><span className="text-orange-500">✓</span><span><b className="text-white">Web & Mobile Apps</b> — Idea to Play Store</span></li>
@@ -485,7 +552,7 @@ export default function Home() {
             <div className="pt-1">
               <h2 className="font-extrabold text-[20px] md:text-[23px] leading-tight">Ravish Chandra Yadav</h2>
               <p className="text-[#FF7A1A] text-[11px] font-bold tracking-[0.12em] mt-1">FOUNDER @ VELORA • AI PRODUCT BUILDER</p>
-              <p className={`text-[12px] md:text-[13px] mt-2 leading-relaxed ${isDark ? "text-white/60" : "text-black/60"}`}>I build <b className={isDark ? "text-white" : "text-black"}>money-making tools, websites & SaaS</b> for founders & bloggers - Fast, SEO-ready, and AdSense-ready.</p>
+              <p className={`text-[12px] md:text-[13px] mt-2 leading-relaxed ${isDark ? "text-white/60" : "text-black/60"}`}>I build <b className={isDark ? "text-white" : "text-black"}>money-making tools, ERP, automation, websites & SaaS</b> for founders, dukaan owners & bloggers - Fast, SEO-ready, and AdSense-ready.</p>
             </div>
           </div>
 
@@ -505,7 +572,7 @@ export default function Home() {
           </div>
 
           <div className={`space-y-3 text-[12px] md:text-[13px] ${isDark ? "text-white/65" : "text-black/65"}`}>
-            <p className="flex gap-2.5"><span className="text-[#FF7A1A]">✓</span><span><b className={isDark ? "text-white" : "text-black"}>Proof, Not Promise:</b> Lorem Pro Tool with 26+ tools is live. Try it yourself. I build what I use.</span></p>
+            <p className="flex gap-2.5"><span className="text-[#FF7A1A]">✓</span><span><b className={isDark ? "text-white" : "text-black"}>Proof, Not Promise:</b> Bahi-Khata ERP and Lorem Pro Tool with 26+ tools are live. Try them yourself. I build what I use.</span></p>
             <p className="flex gap-2.5"><span className="text-[#FF7A1A]">✓</span><span><b className={isDark ? "text-white" : "text-black"}>Speed = Revenue:</b> Next.js + Cloudflare Workers + Supabase - Your site loads in 1 second and ranks on Google.</span></p>
             <p className="flex gap-2.5"><span className="text-[#FF7A1A]">✓</span><span><b className={isDark ? "text-white" : "text-black"}>Blogger Friendly:</b> AdSense Ready, SEO Ready, Mobile Ready - You just add content, the site earns for you.</span></p>
             <p className="flex gap-2.5"><span className="text-[#FF7A1A]">✓</span><span><b className={isDark ? "text-white" : "text-black"}>No Agency Delay:</b> You talk directly to me. No manager, no delay. Message on WhatsApp, reply within 2 hours.</span></p>
@@ -590,7 +657,7 @@ export default function Home() {
       </section>
 
       {/* ===== NEW SECTION 2: E-COMMERCE / ONLINE SHOPPING ===== */}
-      <section className="max-w-[800px] mx-auto px-4 pb-10">
+      <section className="max-w-[800px] mx-auto px-4 pb-5">
         <div className={`bazaru-section relative border-2 rounded-[24px] p-5 md:p-7 overflow-hidden ${isDark ? "bg-gradient-to-br from-[#0F0F1C] via-[#15151F] to-[#0F0F1C] border-purple-500/30" : "bg-gradient-to-br from-purple-50/70 via-white to-blue-50/50 border-purple-500/30"}`}>
           <div className="absolute top-0 left-0 right-0 h-[3px] bazaru-top-line" />
           <div className="absolute inset-0 bazaru-glow-overlay pointer-events-none rounded-[24px]" />
@@ -624,45 +691,99 @@ export default function Home() {
           </div>
         </div>
       </section>
-{/* ===== NEW SECTION 3: CASEFORGE PRO ===== */}
-<section className="max-w-[800px] mx-auto px-4 pb-10">
-  <div className={`relative border-2 rounded-[24px] p-5 md:p-7 overflow-hidden ${isDark ? "bg-gradient-to-br from-[#0F1A1C] via-[#15151F] to-[#0F1A1C] border-cyan-500/30" : "bg-gradient-to-br from-cyan-50/70 via-white to-blue-50/50 border-cyan-500/30"}`}>
-    <div className="absolute top-0 left-0 right-0 h-[3px] bg-gradient-to-r from-transparent via-cyan-400 to-transparent" />
-    <div className="absolute inset-0 pointer-events-none rounded-[24px]" style={{ background: "radial-gradient(circle at 25% 20%, rgba(34,211,238,0.18), transparent 55%), radial-gradient(circle at 75% 80%, rgba(59,130,246,0.12), transparent 55%)" }} />
 
-    <div className="relative z-10">
-      <div className="flex items-center gap-3 mb-4">
-        <div className="w-1.5 h-[32px] rounded-full bg-gradient-to-b from-cyan-400 to-blue-600" />
-        <div>
-          <h3 className="font-extrabold text-[15px] md:text-[17px] bg-gradient-to-r from-cyan-400 to-blue-500 bg-clip-text text-transparent">🔠 CaseForge Pro - Case Converter</h3>
-          <p className={`text-[10px] md:text-[11px] ${isDark ? "text-white/40" : "text-black/40"}`}>By Velora — UPPER, lower, Title, Sentence Case In 1 Click</p>
-        </div>
-        <div className="ml-auto">
-          <span className="text-[10px] font-black px-2.5 py-1 rounded-full bg-gradient-to-r from-cyan-500 to-blue-600 text-white animate-pulse">NEW</span>
-        </div>
-      </div>
+      {/* ===== NEW SECTION 3: CASEFORGE PRO ===== */}
+      <section className="max-w-[800px] mx-auto px-4 pb-5">
+        <div className={`relative border-2 rounded-[24px] p-5 md:p-7 overflow-hidden ${isDark ? "bg-gradient-to-br from-[#0F1A1C] via-[#15151F] to-[#0F1A1C] border-cyan-500/30" : "bg-gradient-to-br from-cyan-50/70 via-white to-blue-50/50 border-cyan-500/30"}`}>
+          <div className="absolute top-0 left-0 right-0 h-[3px] bg-gradient-to-r from-transparent via-cyan-400 to-transparent" />
+          <div className="absolute inset-0 pointer-events-none rounded-[24px]" style={{ background: "radial-gradient(circle at 25% 20%, rgba(34,211,238,0.18), transparent 55%), radial-gradient(circle at 75% 80%, rgba(59,130,246,0.12), transparent 55%)" }} />
 
-      <a href="https://caseforge-pro.vercel.app/" target="_blank" rel="noopener noreferrer"
-        className={`group relative border-2 rounded-xl px-4 py-4 flex items-center gap-3 overflow-hidden transition-all duration-300 hover:-translate-y-1 hover:scale-[1.02] ${isDark ? "bg-[#1E1E2A]/90 border-cyan-500/20 hover:border-cyan-500" : "bg-white/90 border-cyan-500/20 hover:border-cyan-500"}`}>
-        <div className="relative z-10 text-[32px]">🔠</div>
-        <div className="relative z-10 flex-1 min-w-0">
-          <div className={`font-black text-[13px] md:text-[14px] ${isDark ? "text-white" : "text-black"} group-hover:text-cyan-400 transition-colors`}>CaseForge Pro — Smart Case Converter</div>
-          <div className={`text-[10px] md:text-[11px] font-medium mt-0.5 leading-tight ${isDark ? "text-white/50" : "text-black/50"}`}>Convert any text to UPPER, lower, Title, Sentence & Camel Case. Free, fast, no login.</div>
-        </div>
-        <span className="relative z-10 bg-cyan-500 text-white text-[8px] font-black px-1.5 py-0.5 rounded-full hidden sm:block">HOT</span>
-        <span className="relative z-10 opacity-40 group-hover:opacity-100 group-hover:translate-x-1 transition-all text-cyan-500">→</span>
-      </a>
+          <div className="relative z-10">
+            <div className="flex items-center gap-3 mb-4">
+              <div className="w-1.5 h-[32px] rounded-full bg-gradient-to-b from-cyan-400 to-blue-600" />
+              <div>
+                <h3 className="font-extrabold text-[15px] md:text-[17px] bg-gradient-to-r from-cyan-400 to-blue-500 bg-clip-text text-transparent">🔠 CaseForge Pro - Case Converter</h3>
+                <p className={`text-[10px] md:text-[11px] ${isDark ? "text-white/40" : "text-black/40"}`}>By Velora — UPPER, lower, Title, Sentence Case In 1 Click</p>
+              </div>
+              <div className="ml-auto">
+                <span className="text-[10px] font-black px-2.5 py-1 rounded-full bg-gradient-to-r from-cyan-500 to-blue-600 text-white animate-pulse">NEW</span>
+              </div>
+            </div>
 
-      <div className="flex flex-wrap gap-2 mt-4">
-        {['UPPERCASE', 'lowercase', 'Title Case', 'Sentence case'].map((t) => (
-          <span key={t} className={`text-[10px] font-bold px-3 py-1 rounded-full border ${isDark ? "bg-black/30 border-cyan-500/30 text-cyan-300" : "bg-cyan-50 border-cyan-200 text-cyan-700"}`}>{t}</span>
-        ))}
-      </div>
-    </div>
-  </div>
-</section>
-      
-      <section id="products-2" className="max-w-[700px] mx-auto px-4 pb-10">
+            <a href="https://caseforge-pro.vercel.app/" target="_blank" rel="noopener noreferrer"
+              className={`group relative border-2 rounded-xl px-4 py-4 flex items-center gap-3 overflow-hidden transition-all duration-300 hover:-translate-y-1 hover:scale-[1.02] ${isDark ? "bg-[#1E1E2A]/90 border-cyan-500/20 hover:border-cyan-500" : "bg-white/90 border-cyan-500/20 hover:border-cyan-500"}`}>
+              <div className="relative z-10 text-[32px]">🔠</div>
+              <div className="relative z-10 flex-1 min-w-0">
+                <div className={`font-black text-[13px] md:text-[14px] ${isDark ? "text-white" : "text-black"} group-hover:text-cyan-400 transition-colors`}>CaseForge Pro — Smart Case Converter</div>
+                <div className={`text-[10px] md:text-[11px] font-medium mt-0.5 leading-tight ${isDark ? "text-white/50" : "text-black/50"}`}>Convert any text to UPPER, lower, Title, Sentence & Camel Case. Free, fast, no login.</div>
+              </div>
+              <span className="relative z-10 bg-cyan-500 text-white text-[8px] font-black px-1.5 py-0.5 rounded-full hidden sm:block">HOT</span>
+              <span className="relative z-10 opacity-40 group-hover:opacity-100 group-hover:translate-x-1 transition-all text-cyan-500">→</span>
+            </a>
+
+            <div className="flex flex-wrap gap-2 mt-4">
+              {['UPPERCASE', 'lowercase', 'Title Case', 'Sentence case'].map((t) => (
+                <span key={t} className={`text-[10px] font-bold px-3 py-1 rounded-full border ${isDark ? "bg-black/30 border-cyan-500/30 text-cyan-300" : "bg-cyan-50 border-cyan-200 text-cyan-700"}`}>{t}</span>
+              ))}
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* ===== NEW SECTION 4: ERP - BAHI-KHATA ===== */}
+      <section id="erp" className="max-w-[800px] mx-auto px-4 pb-10">
+        <div className={`erp-section relative border-2 rounded-[24px] p-5 md:p-7 overflow-hidden ${isDark ? "bg-gradient-to-br from-[#0A1A12] via-[#15151F] to-[#1A1408] border-emerald-500/40" : "bg-gradient-to-br from-emerald-50/80 via-white to-amber-50/70 border-emerald-500/40"}`}>
+          <div className="absolute top-0 left-0 right-0 h-[3px] erp-top-line" />
+          <div className="absolute inset-0 pointer-events-none rounded-[24px]" style={{ background: "radial-gradient(circle at 20% 15%, rgba(16,185,129,0.20), transparent 55%), radial-gradient(circle at 82% 85%, rgba(245,158,11,0.16), transparent 55%)" }} />
+          <div className="absolute top-7 right-12 text-[14px] erp-coin">🪙</div>
+          <div className="absolute bottom-10 right-24 text-[11px] erp-coin" style={{animationDelay:'1.1s'}}>🪙</div>
+          <div className="absolute top-1/2 right-7 text-[10px] erp-coin" style={{animationDelay:'0.5s'}}>✨</div>
+
+          <div className="relative z-10">
+            <div className="flex items-center gap-3 mb-4">
+              <div className="w-1.5 h-[34px] rounded-full bg-gradient-to-b from-emerald-400 to-amber-500" />
+              <div>
+                <h3 className="font-extrabold text-[15px] md:text-[17px] bg-gradient-to-r from-emerald-400 via-teal-400 to-amber-500 bg-clip-text text-transparent">📒 ERP - Dukaan Software</h3>
+                <p className={`text-[10px] md:text-[11px] ${isDark ? "text-white/40" : "text-black/40"}`}>By Velora — Tumhari Dukaan Ki Nayi Bahi</p>
+              </div>
+              <div className="ml-auto">
+                <span className="erp-badge inline-block text-[10px] font-black px-2.5 py-1 rounded-full bg-gradient-to-r from-emerald-500 to-amber-500 text-black">₹999/- per month</span>
+              </div>
+            </div>
+
+            <a href={ERP_URL} target="_blank" rel="noopener noreferrer" onClick={() => playSound()}
+              className={`erp-card group relative border-2 rounded-xl px-4 py-4 flex items-center gap-3 overflow-hidden ${isDark ? "bg-[#1E1E2A]/90 border-emerald-500/25" : "bg-white/90 border-emerald-500/25"}`}>
+              <div className="absolute inset-0 erp-shine pointer-events-none" />
+              <div className="relative z-10 text-[36px] erp-book">📒</div>
+              <div className="relative z-10 flex-1 min-w-0">
+                <div className={`font-black text-[14px] md:text-[16px] ${isDark ? "text-white" : "text-black"} group-hover:text-emerald-400 transition-colors`}>Bahi-Khata — Full Dukaan ERP <span className="text-amber-500">₹999/- per month</span></div>
+                <div className={`text-[10px] md:text-[11.5px] font-medium mt-0.5 leading-snug ${isDark ? "text-white/55" : "text-black/55"}`}>
+                  Billing, Udhaar, Stock aur Mahine ka Munafa, sab automatic. Cash, UPI QR aur Udhaar, teeno ka bill katega.
+                </div>
+                <div className="hidden sm:flex gap-4 mt-2 text-[10px] font-bold">
+                  <span className="erp-ledger-row text-emerald-400">🧾 Bill ₹1,250 PAID</span>
+                  <span className="erp-ledger-row text-amber-400" style={{animationDelay:'0.7s'}}>📒 Udhaar ₹4,800</span>
+                  <span className="erp-ledger-row text-teal-400" style={{animationDelay:'1.4s'}}>💰 Munafa auto</span>
+                </div>
+              </div>
+              <span className="erp-badge relative z-10 bg-amber-500 text-black text-[8px] font-black px-1.5 py-0.5 rounded-full hidden sm:block">HOT</span>
+              <span className="relative z-10 opacity-40 group-hover:opacity-100 group-hover:translate-x-1.5 transition-all text-emerald-400 font-black">→</span>
+            </a>
+
+            <div className="flex flex-wrap gap-2 mt-4">
+              {['🧾 Billing + UPI QR', '📒 Udhaar Khata', '📦 Stock Alert', '💰 Monthly Profit', '🏪 Multi Shop', '👔 Manager / Staff', '💵 Cash Milan', '💾 Backup'].map((t) => (
+                <span key={t} className={`erp-chip cursor-default text-[10px] font-bold px-3 py-1 rounded-full border ${isDark ? "bg-black/30 border-emerald-500/30 text-emerald-300" : "bg-emerald-50 border-emerald-200 text-emerald-700"}`}>{t}</span>
+              ))}
+            </div>
+
+            <a href={ERP_URL} target="_blank" rel="noopener noreferrer"
+              className="mt-5 block w-full text-center py-3.5 rounded-xl font-black text-black bg-gradient-to-r from-emerald-400 via-teal-400 to-amber-500 hover:scale-[1.02] hover:shadow-[0_12px_35px_rgba(16,185,129,0.45)] transition-all">
+              📒 Open Bahi-Khata ERP Live - ₹999/- per month →
+            </a>
+          </div>
+        </div>
+      </section
+              <section id="products-2" className="max-w-[700px] mx-auto px-4 pb-10">
         <p className="text-[#FF7A1A] font-bold tracking-[0.15em] text-[12px]">FAVOURITE PICKS</p>
         <p className={`text-[10px] tracking-[0.3em] mb-5 ${isDark ? "text-white/40" : "text-black/40"}`}>— MORE FAVOURITE TOOLS</p>
         <div className={`border rounded-2xl p-5 md:p-6 mb-5 ${isDark ? "bg-[#15151F] border-white/[0.07]" : "bg-white border-black/[0.07] shadow-sm"}`}>
@@ -690,12 +811,12 @@ export default function Home() {
         <div className={`border rounded-[28px] overflow-hidden relative ${isDark ? "bg-[#15151F] border-white/[0.07]" : "bg-white border-black/[0.07] shadow-sm"}`}>
           <div className="seo-bar-flow absolute top-0 left-0 w-full h-[3px]" />
           <div className="p-6 md:p-8 pb-0 flex justify-between items-center gap-3"><div><p className="text-[#FF7A1A] font-bold tracking-[0.15em] text-[11px]">SEO • INFORMATION</p><h2 className="text-[20px] md:text-[24px] font-extrabold mt-1">About Velora & User Guide</h2></div><button onClick={()=>setShowSeo(!showSeo)} className="shrink-0 bg-[#FF7A1A] text-black font-black text-[12px] px-5 py-2.5 rounded-full hover:scale-105 transition-all">{showSeo ? "Hide ▲" : "Show ▼"}</button></div>
-          <div className="p-6 md:p-8 pt-4"><p className={`text-[13px] leading-relaxed ${isDark ? "text-white/60" : "text-black/60"}`}><strong className={isDark ? "text-white" : "text-black"}>Velora is a leading Digital Product Lab</strong> founded by Ravish Chandra Yadav. We engineer fast tools like Lorem Pro Tool (26+ Free Tools), ImgBazar (Free Image Hosting) & Bazaru (E-commerce) for founders, bloggers, and creators. All tools are free, browser-based, and SEO optimized. Click Show to read full company profile, how to use guide, and FAQs.</p></div>
+          <div className="p-6 md:p-8 pt-4"><p className={`text-[13px] leading-relaxed ${isDark ? "text-white/60" : "text-black/60"}`}><strong className={isDark ? "text-white" : "text-black"}>Velora is a leading Digital Product Lab</strong> founded by Ravish Chandra Yadav. We engineer fast products like Bahi-Khata ERP (Full Dukaan Software, ₹999/- per month), automation systems, Lorem Pro Tool (26+ Free Tools), ImgBazar (Free Image Hosting) & Bazaru (E-commerce) for dukaan owners, founders, bloggers, and creators. All tools are free, browser-based, and SEO optimized. Click Show to read full company profile, how to use guide, and FAQs.</p></div>
           <div className={`grid transition-all duration-500 ease-in-out ${showSeo ? "grid-rows-[1fr] opacity-100" : "grid-rows-[0fr] opacity-0"}`}>
             <div className="overflow-hidden"><div className={`px-6 md:px-8 pb-8 space-y-8 text-[14px] leading-[1.8] border-t mt-2 pt-6 ${isDark ? "text-white/70 border-white/[0.06]" : "text-black/70 border-black/[0.06]"}`}>
-              <div><h2 className={`text-[22px] md:text-[28px] font-extrabold leading-tight ${isDark ? "text-white" : "text-black"}`}>Velora - Digital Product Lab: Free Online Tools, SaaS, Websites & AI Automation</h2><h3 className={`text-[18px] md:text-[20px] font-bold mt-6 mb-3 ${isDark ? "text-white" : "text-black"}`}>Who We Are & What We Build - Velora Company Profile</h3><p>Velora is a modern Digital Product Lab based in India, founded by <strong className={isDark ? "text-white" : "text-black"}>Ravish Chandra Yadav</strong>. We are not a traditional agency. We are builders who ship. Our mission is simple — to help founders, creators, bloggers and small businesses launch tools, websites, and SaaS products in 7 days, not months. What started as a collection of small utility tools has now become <strong className={isDark ? "text-white" : "text-black"}>Lorem Pro Tool — a 26+ Free Online Tools suite</strong>, <strong className={isDark ? "text-white" : "text-black"}>ImgBazar — Free Image Hosting on Cloudflare R2</strong> and <strong className={isDark ? "text-white" : "text-black"}>Bazaru — Fast E-commerce Website</strong> used by thousands. Velora operates on three pillars: Speed, Quality, and Automation. We use Next.js, Cloudflare Workers, Cloudflare Pages, R2, Vercel, Supabase, and AI to build products that are lightning fast, SEO ready, AdSense ready, and scalable from day one.</p><h3 className={`text-[18px] md:text-[20px] font-bold mt-6 mb-3 ${isDark ? "text-white" : "text-black"}`}>Our Products - Lorem Pro Tool, ImgBazar & Bazaru</h3><p><strong>1. Lorem Pro Tool (26+ Free Tools):</strong> SIP Calculator, EMI Calculator, FIRE Calculator, Income Tax Calculator, Word Counter, AI Detector, YouTube Thumbnail Downloader, Hashtag Generator, QR Generator, Password Generator & more. Best for bloggers, students & creators.<br/><strong>2. ImgBazar (Free Image Hosting):</strong> Upload image without login, get Direct Link, HTML & Markdown link instantly. Use in Blogger, WordPress, Bazaru product images & anywhere. Built on Cloudflare R2 - Unlimited Bandwidth, No Ads on Image.<br/><strong>3. Bazaru (E-commerce):</strong> Fast online shopping website. Add product with ImgBazar link, manage orders, sell directly. Mobile-friendly, SEO-ready.<br/><strong>4. SaaS Boilerplates:</strong> Next.js + Supabase + Auth + Payments + Dashboard - Launch your SaaS in 48 hours.</p></div>
-              <div><h3 className={`text-[18px] md:text-[20px] font-bold mb-3 ${isDark ? "text-white" : "text-black"}`}>User Guide: How To Use Lorem Pro Tool for Blogger</h3><p><strong>Step 1:</strong> Go to Our Products section and click on any tool. <strong>Step 2:</strong> Paste your text or upload image — processing happens in browser, data never leaves device. <strong>Step 3:</strong> Click generate and copy result for your Blogger post. <strong>Step 4:</strong> For Blogger, use Case Converter for titles, Character Counter to keep meta description under 160 chars, Fancy Text for stylish headings, Slug Generator for SEO URLs, and Remove Duplicates to clean keyword lists. No account needed, no limits.</p><h3 className={`text-[18px] md:text-[20px] font-bold mt-6 mb-3 ${isDark ? "text-white" : "text-black"}`}>User Guide: How To Use ImgBazar for Blogger & Bazaru</h3><p><strong>Step 1:</strong> Open ImgBazar. <strong>Step 2:</strong> Drag & Drop or Select Photo from gallery. <strong>Step 3:</strong> Upload hote hi Direct Link copy karo. <strong>Step 4:</strong> Blogger me Image URL me paste karo ya Bazaru me Product Add karte waqt Image URL me paste karo. Photo automatically fit ho jayegi, kabhi gayab nahi hogi.</p></div>
-              <div><h3 className={`text-[20px] font-extrabold mb-4 ${isDark ? "text-white" : "text-black"}`}>Frequently Asked Questions - Velora, Lorem Pro Tool, ImgBazar & Bazaru</h3><div className="space-y-3">{faqs.map((faq, idx)=>(<div key={idx} className={`border rounded-2xl overflow-hidden ${isDark ? "bg-[#0A0A14] border-white/[0.06]" : "bg-[#F8F8FC] border-black/[0.06]"}`}><button onClick={()=>setOpenFaq(openFaq===idx?null:idx)} className="w-full text-left p-4 flex justify-between items-start gap-3"><span className={`font-bold text-[13px] md:text-[14px] ${isDark ? "text-white" : "text-black"}`}>{faq.q}</span><span className={`shrink-0 w-7 h-7 rounded-full flex items-center justify-center text-[12px] transition-all duration-300 ${openFaq===idx?'rotate-45 bg-[#FF7A1A] text-black': isDark ? 'bg-white/5' : 'bg-black/5'}`}>+</span></button><div className={`grid transition-all duration-300 ${openFaq===idx?'grid-rows-[1fr] opacity-100':'grid-rows-[0fr] opacity-0'}`}><div className="overflow-hidden"><p className={`px-4 pb-4 text-[12px] leading-relaxed ${isDark ? "text-white/60" : "text-black/60"}`}>{faq.a}</p></div></div></div>))}</div></div>
+              <div><h2 className={`text-[22px] md:text-[28px] font-extrabold leading-tight ${isDark ? "text-white" : "text-black"}`}>Velora - Digital Product Lab: ERP Software, Automation, Free Online Tools, SaaS, Websites & AI Automation</h2><h3 className={`text-[18px] md:text-[20px] font-bold mt-6 mb-3 ${isDark ? "text-white" : "text-black"}`}>Who We Are & What We Build - Velora Company Profile</h3><p>Velora is a modern Digital Product Lab based in India, founded by <strong className={isDark ? "text-white" : "text-black"}>Ravish Chandra Yadav</strong>. We are not a traditional agency. We are builders who ship. Our mission is simple — to help founders, creators, bloggers, dukaan owners and small businesses launch tools, ERP, automation, websites, and SaaS products in 7 days, not months. What started as a collection of small utility tools has now become <strong className={isDark ? "text-white" : "text-black"}>Bahi-Khata ERP — Full Dukaan Software at ₹999/- per month</strong>, <strong className={isDark ? "text-white" : "text-black"}>Lorem Pro Tool — a 26+ Free Online Tools suite</strong>, <strong className={isDark ? "text-white" : "text-black"}>ImgBazar — Free Image Hosting on Cloudflare R2</strong> and <strong className={isDark ? "text-white" : "text-black"}>Bazaru — Fast E-commerce Website</strong> used by thousands. Velora operates on three pillars: Speed, Quality, and Automation. We use Next.js, Cloudflare Workers, Cloudflare Pages, R2, Vercel, Supabase, and AI to build products that are lightning fast, SEO ready, AdSense ready, and scalable from day one.</p><h3 className={`text-[18px] md:text-[20px] font-bold mt-6 mb-3 ${isDark ? "text-white" : "text-black"}`}>Our Products - Bahi-Khata ERP, Lorem Pro Tool, ImgBazar & Bazaru</h3><p><strong>1. Bahi-Khata ERP (₹999/- per month):</strong> Tumhari Dukaan Ki Nayi Bahi. Billing with Cash, UPI QR & Udhaar, Credit Ledger, Stock with Low Stock Alert, Supplier Purchase, Kharcha, Monthly Profit automatic, Cash Milan, Multi Shop, Manager & Staff with Owner Approval, Stock Transfer, Backup, Trash & Restore. Best for Kirana, Medical, Kapda, Mobile, Hardware, Cosmetic, Bakery and General Store.<br/><strong>2. Automation Systems:</strong> AI, WhatsApp & workflow automation for businesses. Reminder, follow-up, report aur roz ka dohraaya kaam apne aap hoga.<br/><strong>3. Lorem Pro Tool (26+ Free Tools):</strong> SIP Calculator, EMI Calculator, FIRE Calculator, Income Tax Calculator, Word Counter, AI Detector, YouTube Thumbnail Downloader, Hashtag Generator, QR Generator, Password Generator & more. Best for bloggers, students & creators.<br/><strong>4. ImgBazar (Free Image Hosting):</strong> Upload image without login, get Direct Link, HTML & Markdown link instantly. Use in Blogger, WordPress, Bazaru product images & anywhere. Built on Cloudflare R2 - Unlimited Bandwidth, No Ads on Image.<br/><strong>5. Bazaru (E-commerce):</strong> Fast online shopping website. Add product with ImgBazar link, manage orders, sell directly. Mobile-friendly, SEO-ready.<br/><strong>6. SaaS Boilerplates:</strong> Next.js + Supabase + Auth + Payments + Dashboard - Launch your SaaS in 48 hours.</p></div>
+              <div><h3 className={`text-[18px] md:text-[20px] font-bold mb-3 ${isDark ? "text-white" : "text-black"}`}>User Guide: How To Use Bahi-Khata ERP</h3><p><strong>Step 1:</strong> Open bahi-khata.run4ravish.workers.dev and create your account. <strong>Step 2:</strong> Add your dukaan, category and UPI ID. <strong>Step 3:</strong> Add stock with kharid daam and bechne ka daam. <strong>Step 4:</strong> Kaato bill - Cash, UPI QR ya Udhaar. Stock apne aap ghatega, udhaar khate me jayega, aur mahine ka munafa apne aap niklega. Price only ₹999/- per month.</p><h3 className={`text-[18px] md:text-[20px] font-bold mt-6 mb-3 ${isDark ? "text-white" : "text-black"}`}>User Guide: How To Use Lorem Pro Tool for Blogger</h3><p><strong>Step 1:</strong> Go to Our Products section and click on any tool. <strong>Step 2:</strong> Paste your text or upload image — processing happens in browser, data never leaves device. <strong>Step 3:</strong> Click generate and copy result for your Blogger post. <strong>Step 4:</strong> For Blogger, use Case Converter for titles, Character Counter to keep meta description under 160 chars, Fancy Text for stylish headings, Slug Generator for SEO URLs, and Remove Duplicates to clean keyword lists. No account needed, no limits.</p><h3 className={`text-[18px] md:text-[20px] font-bold mt-6 mb-3 ${isDark ? "text-white" : "text-black"}`}>User Guide: How To Use ImgBazar for Blogger & Bazaru</h3><p><strong>Step 1:</strong> Open ImgBazar. <strong>Step 2:</strong> Drag & Drop or Select Photo from gallery. <strong>Step 3:</strong> Upload hote hi Direct Link copy karo. <strong>Step 4:</strong> Blogger me Image URL me paste karo ya Bazaru me Product Add karte waqt Image URL me paste karo. Photo automatically fit ho jayegi, kabhi gayab nahi hogi.</p></div>
+              <div><h3 className={`text-[20px] font-extrabold mb-4 ${isDark ? "text-white" : "text-black"}`}>Frequently Asked Questions - Velora, Bahi-Khata ERP, Lorem Pro Tool, ImgBazar & Bazaru</h3><div className="space-y-3">{faqs.map((faq, idx)=>(<div key={idx} className={`border rounded-2xl overflow-hidden ${isDark ? "bg-[#0A0A14] border-white/[0.06]" : "bg-[#F8F8FC] border-black/[0.06]"}`}><button onClick={()=>setOpenFaq(openFaq===idx?null:idx)} className="w-full text-left p-4 flex justify-between items-start gap-3"><span className={`font-bold text-[13px] md:text-[14px] ${isDark ? "text-white" : "text-black"}`}>{faq.q}</span><span className={`shrink-0 w-7 h-7 rounded-full flex items-center justify-center text-[12px] transition-all duration-300 ${openFaq===idx?'rotate-45 bg-[#FF7A1A] text-black': isDark ? 'bg-white/5' : 'bg-black/5'}`}>+</span></button><div className={`grid transition-all duration-300 ${openFaq===idx?'grid-rows-[1fr] opacity-100':'grid-rows-[0fr] opacity-0'}`}><div className="overflow-hidden"><p className={`px-4 pb-4 text-[12px] leading-relaxed ${isDark ? "text-white/60" : "text-black/60"}`}>{faq.a}</p></div></div></div>))}</div></div>
             </div></div>
           </div>
         </div>
@@ -704,7 +825,7 @@ export default function Home() {
       <footer className={`max-w-[1100px] mx-auto mt-8 border-t mx-3 md:mx-auto pt-8 pb-8 ${isDark ? "border-white/[0.06]" : "border-black/[0.06]"}`}>
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8 px-6 md:px-2">
           <div className="pl-1"><div className="flex items-center gap-2"><img src={isDark ? "/logo-dark.png" : "/logo.png"} className="w-10 h-10 object-contain" alt="" /><img src={isDark ? "/velora-text.png" : "/velora-white-text-logo.png"} className="h-7 object-contain" alt="" /></div><p className={`text-[12px] mt-3 ${isDark ? "text-white/40" : "text-black/40"}`}>Velora - Digital Product Lab. We engineer fast, SEO & AdSense-ready products for founders.</p></div>
-          <div className="pl-2 md:pl-4"><p className="font-bold text-[13px] mb-3">Quick Links</p><div className={`flex flex-col gap-2.5 text-[13px] ${isDark ? "text-white/50" : "text-black/50"}`}><a href="#products" className="hover:text-[#FF7A1A]">Our Products</a><a href="#contact" className="hover:text-[#FF7A1A]">Start a Project</a><a href="https://lorem-pro-tool.run4ravish.workers.dev/write-for-us" target="_blank" rel="noopener noreferrer" className="text-emerald-400 font-bold hover:text-emerald-300">✍️ Write For Us - FREE DoFollow</a></div></div>
+          <div className="pl-2 md:pl-4"><p className="font-bold text-[13px] mb-3">Quick Links</p><div className={`flex flex-col gap-2.5 text-[13px] ${isDark ? "text-white/50" : "text-black/50"}`}><a href={ERP_URL} target="_blank" rel="noopener noreferrer" className="text-emerald-400 font-black hover:text-amber-400">📒 ERP - Bahi-Khata ₹999/- per month</a><a href="#products" className="hover:text-[#FF7A1A]">Our Products</a><a href="#contact" className="hover:text-[#FF7A1A]">Start a Project</a><a href="https://lorem-pro-tool.run4ravish.workers.dev/write-for-us" target="_blank" rel="noopener noreferrer" className="text-emerald-400 font-bold hover:text-emerald-300">✍️ Write For Us - FREE DoFollow</a></div></div>
           <div className="pl-2 md:pl-4"><p className="font-bold text-[13px] mb-3">Legal</p><div className={`flex flex-col gap-2.5 text-[13px] ${isDark ? "text-white/50" : "text-black/50"}`}><button onClick={()=>setActiveModal("Disclaimer")} className="text-left hover:text-[#FF7A1A]">Disclaimer</button><button onClick={()=>setActiveModal("Privacy")} className="text-left hover:text-[#FF7A1A]">Privacy Policy</button><button onClick={()=>setActiveModal("About")} className="text-left hover:text-[#FF7A1A]">About Us</button><button onClick={()=>setActiveModal("Terms")} className="text-left hover:text-[#FF7A1A]">Terms & Conditions</button></div></div>
           <div className="pl-2 md:pl-4"><p className="font-bold text-[13px] mb-3">Contact</p><p className={`text-[13px] ${isDark ? "text-white/50" : "text-black/50"}`}>hello@velora.dev</p><p className={`text-[13px] mt-1 ${isDark ? "text-white/50" : "text-black/50"}`}>WhatsApp: +91 82997 46179</p><p className={`text-[11px] mt-2 ${isDark ? "text-white/30" : "text-black/30"}`}>Founded by Yadav Ravish</p></div>
         </div>
@@ -736,9 +857,11 @@ export default function Home() {
               {activeModal==="About" && (
                 <div>
                   <h2 className="text-[20px] font-bold text-black dark:text-white mb-2">About Velora - Digital Product Lab & Online Startup</h2>
-                  <p className="mb-3"><strong>Velora is a Digital Product Lab and online startup</strong> founded by <strong>Yadav Ravish</strong>. Velora is a modern platform that engineers <strong>websites, web apps, mobile apps, SaaS products, boilerplates, AI tools, free online tools, image hosting & e-commerce</strong> for students, creators, startups, and small businesses in India and worldwide.</p>
+                  <p className="mb-3"><strong>Velora is a Digital Product Lab and online startup</strong> founded by <strong>Yadav Ravish</strong>. Velora is a modern platform that engineers <strong>websites, web apps, mobile apps, SaaS products, ERP software, automation systems, boilerplates, AI tools, free online tools, image hosting & e-commerce</strong> for students, creators, startups, dukaan owners, and small businesses in India and worldwide.</p>
                   <h3 className="text-[16px] font-bold text-black dark:text-white mt-4 mb-1">What Does Velora Build?</h3>
                   <ul className="list-disc pl-5 mb-3 space-y-1">
+                    <li><strong>Bahi-Khata ERP:</strong> Full Dukaan Software - Billing, Udhaar, Stock, Monthly Profit. Only ₹999/- per month.</li>
+                    <li><strong>Automation Systems:</strong> AI, WhatsApp & workflow automation that saves hours daily.</li>
                     <li><strong>Websites & Web Apps:</strong> Fast, SEO-friendly business websites, portfolio websites, and e-commerce websites.</li>
                     <li><strong>SaaS Tools & Platforms:</strong> Complete SaaS products like Lorem Pro Tool - 26+ free online tools in one place.</li>
                     <li><strong>AI Tools & Automation:</strong> AI Detector, AI content tools, YouTube tools, and AI automation workflows.</li>
@@ -748,26 +871,29 @@ export default function Home() {
                     <li><strong>Creator Utilities:</strong> Word Counter, SIP Calculator, FD Calculator, YouTube Thumbnail Downloader, and more.</li>
                   </ul>
                   <h3 className="text-[16px] font-bold text-black dark:text-white mt-4 mb-1">Our Projects</h3>
-                  <p className="mb-3">We have already developed many projects like <strong>Lorem Pro Tool</strong> - a free all-in-one tools website with 26+ tools like Lorem Ipsum Generator, Word Counter, SIP Calculator, Income Tax Calculator, and YouTube Tools. <strong>ImgBazar</strong> - free image hosting on Cloudflare R2. <strong>Bazaru</strong> - e-commerce. And many more upcoming SaaS, AI tools, and boilerplates are coming soon under Velora.</p>
+                  <p className="mb-3">We have already developed many projects like <strong>Bahi-Khata ERP</strong> - full dukaan software at ₹999/- per month, <strong>Lorem Pro Tool</strong> - a free all-in-one tools website with 26+ tools like Lorem Ipsum Generator, Word Counter, SIP Calculator, Income Tax Calculator, and YouTube Tools. <strong>ImgBazar</strong> - free image hosting on Cloudflare R2. <strong>Bazaru</strong> - e-commerce. And many more upcoming SaaS, ERP, automation, AI tools, and boilerplates are coming soon under Velora.</p>
                   <h3 className="text-[16px] font-bold text-black dark:text-white mt-4 mb-1">Our Vision</h3>
-                  <p>Our vision at Velora is simple - Build fast, beautiful, and useful digital products that anyone can use for free or at low cost. Founded by Yadav Ravish, Velora believes every creator should have premium tools without paying heavy prices.</p>
-                  <p className="mt-3">Want your own website, SaaS, or tool? Visit <a href="https://velora-cloud.run4ravish.workers.dev/" target="_blank" rel="noopener noreferrer" className="text-[#FF7A1A] font-bold">velora-cloud.run4ravish.workers.dev</a></p>
+                  <p>Our vision at Velora is simple - Build fast, beautiful, and useful digital products that anyone can use for free or at low cost. Founded by Yadav Ravish, Velora believes every creator and dukaan owner should have premium software without paying heavy prices.</p>
+                  <p className="mt-3">Want your own website, ERP, automation, SaaS, or tool? Visit <a href="https://velora-cloud.run4ravish.workers.dev/" target="_blank" rel="noopener noreferrer" className="text-[#FF7A1A] font-bold">velora-cloud.run4ravish.workers.dev</a></p>
                 </div>
               )}
               {activeModal==="Contact" && (
                 <div>
-                  <h2 className="text-[20px] font-bold text-black dark:text-white mb-2">Contact Velora - Get Your Website, App & SaaS Built</h2>
-                  <p className="mb-3">Have a project in mind? <strong>Contact Velora</strong> for <strong>website development, web app development, SaaS development, AI tools, boilerplates, image hosting like ImgBazar, e-commerce like Bazaru, and custom online tools</strong>. Velora is founded by <strong>Yadav Ravish</strong> and we reply within 2 hours.</p>
+                  <h2 className="text-[20px] font-bold text-black dark:text-white mb-2">Contact Velora - Get Your Website, App, ERP, Automation & SaaS Built</h2>
+                  <p className="mb-3">Have a project in mind? <strong>Contact Velora</strong> for <strong>website development, web app development, SaaS development, ERP software, automation systems, AI tools, boilerplates, image hosting like ImgBazar, e-commerce like Bazaru, and custom online tools</strong>. Velora is founded by <strong>Yadav Ravish</strong> and we reply within 2 hours.</p>
                   <h3 className="text-[16px] font-bold text-black dark:text-white mt-4 mb-1">Contact Details</h3>
                   <div className="bg-black/5 dark:bg-white/5 p-3 rounded-xl mb-3">
                     <p><strong>Email:</strong> hello@velora.dev</p>
                     <p><strong>WhatsApp:</strong> +91 82997 46179</p>
                     <p><strong>Website:</strong> <a href="https://velora-cloud.run4ravish.workers.dev/" target="_blank" rel="noopener noreferrer" className="text-[#FF7A1A] font-bold">velora-cloud.run4ravish.workers.dev</a></p>
-                    <p><strong>Our Products:</strong> Lorem Pro Tool - 26+ Free Online Tools, ImgBazar, Bazaru</p>
+                    <p><strong>ERP:</strong> <a href={ERP_URL} target="_blank" rel="noopener noreferrer" className="text-emerald-400 font-bold">Bahi-Khata ERP - ₹999/- per month</a></p>
+                    <p><strong>Our Products:</strong> Bahi-Khata ERP, Lorem Pro Tool - 26+ Free Online Tools, ImgBazar, Bazaru</p>
                     <p><strong>Founder:</strong> Yadav Ravish</p>
                   </div>
                   <h3 className="text-[16px] font-bold text-black dark:text-white mt-4 mb-1">What Can We Build For You?</h3>
                   <ul className="list-disc pl-5 space-y-1">
+                    <li>ERP Software like Bahi-Khata, Dukaan Software, Billing Software</li>
+                    <li>Automation Systems - AI, WhatsApp & Workflow Automation</li>
                     <li>Business Website, Portfolio Website, Blog Website</li>
                     <li>SaaS Product, AI Tool Website, Tools Website like Lorem Pro Tool</li>
                     <li>Image Hosting Website like ImgBazar, E-commerce like Bazaru</li>
@@ -779,25 +905,25 @@ export default function Home() {
               )}
               {activeModal==="Disclaimer" && (
                 <div>
-                  <h2 className="text-[20px] font-bold text-black dark:text-white mb-2">Disclaimer - Velora & Lorem Pro Tool</h2>
-                  <p className="mb-3">The information and tools provided by <strong>Velora</strong> and <strong>Lorem Pro Tool</strong> are for general, educational, and informational purposes only. <strong>Velora is a Digital Product Lab founded by Yadav Ravish</strong> that engineers websites, SaaS products, AI tools, boilerplates, image hosting, e-commerce and free online tools.</p>
+                  <h2 className="text-[20px] font-bold text-black dark:text-white mb-2">Disclaimer - Velora, Bahi-Khata ERP & Lorem Pro Tool</h2>
+                  <p className="mb-3">The information and tools provided by <strong>Velora</strong>, <strong>Bahi-Khata ERP</strong> and <strong>Lorem Pro Tool</strong> are for general, educational, and informational purposes only. <strong>Velora is a Digital Product Lab founded by Yadav Ravish</strong> that engineers websites, SaaS products, ERP software, automation systems, AI tools, boilerplates, image hosting, e-commerce and free online tools.</p>
                   <h3 className="text-[16px] font-bold text-black dark:text-white mt-4 mb-1">1. General Information</h3>
-                  <p className="mb-3">While we try to keep all tools like SIP Calculator, FD Calculator, Income Tax Calculator, Word Counter, and YouTube Tools accurate, we make no warranties about completeness, reliability, or accuracy. Any reliance you place on such information is at your own risk.</p>
-                  <h3 className="text-[16px] font-bold text-black dark:text-white mt-4 mb-1">2. Financial Tools</h3>
-                  <p className="mb-3">Our finance calculators provide only estimates. Velora is not a financial advisor, bank, or CA. Please consult a professional before taking financial decisions.</p>
+                  <p className="mb-3">While we try to keep all tools like SIP Calculator, FD Calculator, Income Tax Calculator, Word Counter, YouTube Tools and ERP calculations accurate, we make no warranties about completeness, reliability, or accuracy. Any reliance you place on such information is at your own risk.</p>
+                  <h3 className="text-[16px] font-bold text-black dark:text-white mt-4 mb-1">2. Financial Tools & ERP</h3>
+                  <p className="mb-3">Our finance calculators and Bahi-Khata ERP profit figures provide only estimates based on data entered by the user. Velora is not a financial advisor, bank, or CA. Please consult a professional before taking financial decisions.</p>
                   <h3 className="text-[16px] font-bold text-black dark:text-white mt-4 mb-1">3. Generated Content</h3>
                   <p className="mb-3">Fake data, lorem ipsum, fancy text, and other generated content should not be used for illegal or fraudulent purposes. It is only for testing, designing, and demo purposes.</p>
                   <h3 className="text-[16px] font-bold text-black dark:text-white mt-4 mb-1">4. Liability</h3>
-                  <p>Velora, Lorem Pro Tool, ImgBazar, Bazaru and founder Yadav Ravish shall not be liable for any loss or damage arising from use of this website. For questions, contact us at hello@velora.dev or visit <a href="https://velora-cloud.run4ravish.workers.dev/" target="_blank" rel="noopener noreferrer" className="text-[#FF7A1A] font-bold">Velora Website</a>.</p>
+                  <p>Velora, Bahi-Khata ERP, Lorem Pro Tool, ImgBazar, Bazaru and founder Yadav Ravish shall not be liable for any loss or damage arising from use of this website. For questions, contact us at hello@velora.dev or visit <a href="https://velora-cloud.run4ravish.workers.dev/" target="_blank" rel="noopener noreferrer" className="text-[#FF7A1A] font-bold">Velora Website</a>.</p>
                 </div>
               )}
               {(activeModal==="Privacy" || activeModal==="Privacy Policy") && (
                 <div>
                   <h2 className="text-[20px] font-bold text-black dark:text-white mb-2">Privacy Policy - Velora</h2>
                   <p className="text-[12px] opacity-60 mb-3">Last Updated: November 06, 2026</p>
-                  <p className="mb-3">At <strong>Velora</strong>, we respect your privacy. This policy explains how we handle information on Velora website and our products like <strong>Lorem Pro Tool</strong> - 26+ free online tools, <strong>ImgBazar</strong> & <strong>Bazaru</strong>. <strong>Velora is a Digital Product Lab founded by Yadav Ravish</strong> that builds websites, SaaS, AI tools, boilerplates, and creator utilities.</p>
+                  <p className="mb-3">At <strong>Velora</strong>, we respect your privacy. This policy explains how we handle information on Velora website and our products like <strong>Bahi-Khata ERP</strong>, <strong>Lorem Pro Tool</strong> - 26+ free online tools, <strong>ImgBazar</strong> & <strong>Bazaru</strong>. <strong>Velora is a Digital Product Lab founded by Yadav Ravish</strong> that builds websites, SaaS, ERP, automation, AI tools, boilerplates, and creator utilities.</p>
                   <h3 className="text-[16px] font-bold text-black dark:text-white mt-4 mb-1">1. Data Collection</h3>
-                  <p className="mb-3">We do not collect, store, or ask for any personal data. No login, no signup, no email required. You can use all our tools directly. Your input stays in your browser only.</p>
+                  <p className="mb-3">On this website and free tools, we do not collect, store, or ask for any personal data. No login, no signup, no email required. Bahi-Khata ERP stores only the dukaan data entered by its owner, needed to run billing, udhaar, stock and profit. Your free tool input stays in your browser only.</p>
                   <h3 className="text-[16px] font-bold text-black dark:text-white mt-4 mb-1">2. Processing</h3>
                   <p className="mb-3">All text generation, calculations, and tool processing happens 100% inside your browser. It is not sent to or saved on our servers.</p>
                   <h3 className="text-[16px] font-bold text-black dark:text-white mt-4 mb-1">3. Cookies & Analytics</h3>
@@ -812,22 +938,24 @@ export default function Home() {
                 <div>
                   <h2 className="text-[20px] font-bold text-black dark:text-white mb-2">Terms & Conditions - Velora</h2>
                   <p className="text-[12px] opacity-60 mb-3">Last Updated: November 06, 2026</p>
-                  <p className="mb-3">Welcome to <strong>Velora</strong>. By using our website <a href="https://velora-cloud.run4ravish.workers.dev/" target="_blank" rel="noopener noreferrer" className="text-[#FF7A1A] font-bold">velora-cloud.run4ravish.workers.dev</a> and our products like <strong>Lorem Pro Tool, ImgBazar & Bazaru</strong>, you agree to these Terms & Conditions. <strong>Velora is a Digital Product Lab founded by Yadav Ravish</strong> that engineers websites, web apps, SaaS products, AI tools, boilerplates, image hosting, e-commerce and free online tools. Please read these terms carefully.</p>
+                  <p className="mb-3">Welcome to <strong>Velora</strong>. By using our website <a href="https://velora-cloud.run4ravish.workers.dev/" target="_blank" rel="noopener noreferrer" className="text-[#FF7A1A] font-bold">velora-cloud.run4ravish.workers.dev</a> and our products like <strong>Bahi-Khata ERP, Lorem Pro Tool, ImgBazar & Bazaru</strong>, you agree to these Terms & Conditions. <strong>Velora is a Digital Product Lab founded by Yadav Ravish</strong> that engineers websites, web apps, SaaS products, ERP software, automation systems, AI tools, boilerplates, image hosting, e-commerce and free online tools. Please read these terms carefully.</p>
                   <h3 className="text-[16px] font-bold text-black dark:text-white mt-4 mb-1">1. Acceptance of Terms</h3>
-                  <p className="mb-3">By accessing Velora website or using Lorem Pro Tool, ImgBazar, Bazaru and other Velora products, you agree to follow these terms. If you do not agree, please do not use our website or services.</p>
-                  <h3 className="text-[16px] font-bold text-black dark:text-white mt-4 mb-1">2. Use of Our Services</h3>
-                  <p className="mb-3">You can use our free tools like Word Counter, SIP Calculator, Lorem Ipsum Generator, YouTube Thumbnail Downloader, and AI Detector for personal, educational, and commercial purposes. You agree NOT to use our tools for any illegal, harmful, fraudulent, or abusive activity.</p>
-                  <h3 className="text-[16px] font-bold text-black dark:text-white mt-4 mb-1">3. Intellectual Property</h3>
-                  <p className="mb-3">All content, design, logo, code, boilerplates, and tools on Velora website are owned by Velora. You cannot copy, resell, or claim our Velora logo, brand name, or source code as your own without written permission from Yadav Ravish.</p>
-                  <h3 className="text-[16px] font-bold text-black dark:text-white mt-4 mb-1">4. Client Projects & Services</h3>
-                  <p className="mb-3">If you hire Velora for website development, SaaS development, AI tool, image hosting, e-commerce or boilerplate development, project timeline, price, and delivery will be discussed on email before starting work. Advance payment may be required for custom projects. Once delivered, client is responsible for maintaining their own website unless maintenance plan is taken.</p>
-                  <h3 className="text-[16px] font-bold text-black dark:text-white mt-4 mb-1">5. Free Tools - No Warranty</h3>
+                  <p className="mb-3">By accessing Velora website or using Bahi-Khata ERP, Lorem Pro Tool, ImgBazar, Bazaru and other Velora products, you agree to follow these terms. If you do not agree, please do not use our website or services.</p>
+                  <h3 className="text-[16px] font-bold text-black dark:text-white mt-4 mb-1">2. Bahi-Khata ERP Subscription</h3>
+                  <p className="mb-3">Bahi-Khata ERP is a paid subscription at <strong>₹999/- per month</strong>. Plan activates after payment approval. Free trial, grace period and feature availability are decided by Velora and may change.</p>
+                  <h3 className="text-[16px] font-bold text-black dark:text-white mt-4 mb-1">3. Use of Our Services</h3>
+                  <p className="mb-3">You can use our free tools like Word Counter, SIP Calculator, Lorem Ipsum Generator, YouTube Thumbnail Downloader, and AI Detector for personal, educational, and commercial purposes. You agree NOT to use our tools, ERP or automation for any illegal, harmful, fraudulent, or abusive activity.</p>
+                  <h3 className="text-[16px] font-bold text-black dark:text-white mt-4 mb-1">4. Intellectual Property</h3>
+                  <p className="mb-3">All content, design, logo, code, boilerplates, ERP, automation systems and tools on Velora website are owned by Velora. You cannot copy, resell, or claim our Velora logo, brand name, or source code as your own without written permission from Yadav Ravish.</p>
+                  <h3 className="text-[16px] font-bold text-black dark:text-white mt-4 mb-1">5. Client Projects & Services</h3>
+                  <p className="mb-3">If you hire Velora for website development, SaaS development, ERP, automation, AI tool, image hosting, e-commerce or boilerplate development, project timeline, price, and delivery will be discussed on email before starting work. Advance payment may be required for custom projects. Once delivered, client is responsible for maintaining their own website unless maintenance plan is taken.</p>
+                  <h3 className="text-[16px] font-bold text-black dark:text-white mt-4 mb-1">6. Free Tools - No Warranty</h3>
                   <p className="mb-3">All free tools are provided AS IS, without any warranty. Finance calculators like SIP, FD, Income Tax Calculator give only estimates. Velora is not responsible for any financial loss based on these estimates.</p>
-                  <h3 className="text-[16px] font-bold text-black dark:text-white mt-4 mb-1">6. Limitation of Liability</h3>
-                  <p className="mb-3">Velora, Lorem Pro Tool, ImgBazar, Bazaru and founder Yadav Ravish shall not be liable for any direct, indirect, or consequential loss or damage arising from use of our website, tools, or services.</p>
-                  <h3 className="text-[16px] font-bold text-black dark:text-white mt-4 mb-1">7. Changes To Terms</h3>
+                  <h3 className="text-[16px] font-bold text-black dark:text-white mt-4 mb-1">7. Limitation of Liability</h3>
+                  <p className="mb-3">Velora, Bahi-Khata ERP, Lorem Pro Tool, ImgBazar, Bazaru and founder Yadav Ravish shall not be liable for any direct, indirect, or consequential loss or damage arising from use of our website, tools, ERP, automation, or services.</p>
+                  <h3 className="text-[16px] font-bold text-black dark:text-white mt-4 mb-1">8. Changes To Terms</h3>
                   <p className="mb-3">Velora may update these Terms & Conditions at any time to reflect new products, services, or legal requirements. Updated terms will be shown on this page with new date.</p>
-                  <h3 className="text-[16px] font-bold text-black dark:text-white mt-4 mb-1">8. Contact Us</h3>
+                  <h3 className="text-[16px] font-bold text-black dark:text-white mt-4 mb-1">9. Contact Us</h3>
                   <p>If you have any questions about these Terms, contact us at <strong>hello@velora.dev</strong> or visit <a href="https://velora-cloud.run4ravish.workers.dev/" target="_blank" rel="noopener noreferrer" className="text-[#FF7A1A] font-bold">velora-cloud.run4ravish.workers.dev</a>. Thank you for using Velora.</p>
                 </div>
               )}
