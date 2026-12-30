@@ -403,13 +403,13 @@ export default function Home() {
         )}
       </div>
 
-      <section className="relative max-w-[1100px] mx-auto text-center pt-12 md:pt-20 pb-8 px-4">
+<section className="relative max-w-[1100px] mx-auto text-center pt-12 md:pt-20 pb-8 px-4">
         <h1 className="text-[36px] sm:text-[42px] md:text-[68px] font-extrabold leading-[0.95]">Got an Idea?<br/><span className="text-[#FF7A1A]">Let&apos;s Build It.</span></h1>
         <p className={`mt-5 max-w-[520px] mx-auto text-[14px] md:text-[15px] px-2 ${isDark ? "text-white/60" : "text-black/60"}`}>Velora is a Digital Product Lab by Ravish Chandra Yadav. We engineer fast, SEO & AdSense-ready tools, boilerplates, SaaS, ERP, automation, websites & apps on Next.js + Cloudflare. Creators of Bahi-Khata ERP (₹999/- per month), Lorem Pro Tool (26+ Free Tools), ImgBazar & Bazaru.</p>
         <div className="mt-8 flex flex-col items-center gap-3">
-          <a href="#contact" className="w-[280px] max-w-[90vw] px-8 py-3.5 bg-[#FF7A1A] text-white font-bold rounded-xl">Start a Project →</a>
-          <a href="#erp" className="erp-menu-btn w-[280px] max-w-[90vw] px-8 py-3 bg-gradient-to-r from-emerald-500 to-amber-500 text-black font-black rounded-xl">📒 Bahi-Khata ERP ₹999/- per month</a>
-          <a href="#products" className={`w-[280px] max-w-[90vw] px-8 py-3 border rounded-xl ${isDark ? "border-[#FF7A1A]/40 text-[#FF7A1A]" : "border-[#FF7A1A]/40 text-[#FF7A1A] bg-white"}`}>View Our Work</a>
+          <a href="#contact" className="w-[320px] max-w-[92vw] px-4 py-3.5 bg-[#FF7A1A] text-white font-bold rounded-xl">Start a Project →</a>
+          <a href="#erp" className="erp-menu-btn w-[320px] max-w-[92vw] px-4 py-3 whitespace-nowrap text-[15px] bg-gradient-to-r from-emerald-500 to-amber-500 text-black font-black rounded-xl">📒 Bahi-Khata ERP ₹999/- per month</a>
+          <a href="#products" className={`w-[320px] max-w-[92vw] px-4 py-3 border rounded-xl ${isDark ? "border-[#FF7A1A]/40 text-[#FF7A1A]" : "border-[#FF7A1A]/40 text-[#FF7A1A] bg-white"}`}>View Our Work</a>
         </div>
       </section>
             {/* WRITE FOR US - DOFOLLOW BANNER (UNCHANGED - Green animation preserved) */}
