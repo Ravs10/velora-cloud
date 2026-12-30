@@ -739,8 +739,7 @@ export default function Home() {
           </div>
         </div>
       </section>
-
-      {/* ===== NEW SECTION 4: ERP - BAHI-KHATA ===== */}
+{/* ===== NEW SECTION 4: ERP - BAHI-KHATA ===== */}
       <section id="erp" className="max-w-[800px] mx-auto px-4 pb-10">
         <div className={`erp-section relative border-2 rounded-[24px] p-5 md:p-7 overflow-hidden ${isDark ? "bg-gradient-to-br from-[#0A1A12] via-[#15151F] to-[#1A1408] border-emerald-500/40" : "bg-gradient-to-br from-emerald-50/80 via-white to-amber-50/70 border-emerald-500/40"}`}>
           <div className="absolute top-0 left-0 right-0 h-[3px] erp-top-line" />
@@ -750,14 +749,14 @@ export default function Home() {
           <div className="absolute top-1/2 right-7 text-[10px] erp-coin" style={{animationDelay:'0.5s'}}>✨</div>
 
           <div className="relative z-10">
-            <div className="flex items-center gap-3 mb-4">
-              <div className="w-1.5 h-[34px] rounded-full bg-gradient-to-b from-emerald-400 to-amber-500" />
-              <div>
-                <h3 className="font-extrabold text-[15px] md:text-[17px] bg-gradient-to-r from-emerald-400 via-teal-400 to-amber-500 bg-clip-text text-transparent">📒 ERP - Dukaan Software</h3>
-                <p className={`text-[10px] md:text-[11px] ${isDark ? "text-white/40" : "text-black/40"}`}>By Velora — Tumhari Dukaan Ki Nayi Bahi</p>
+            <div className="flex items-center gap-2 mb-4">
+              <div className="w-1.5 h-[34px] shrink-0 rounded-full bg-gradient-to-b from-emerald-400 to-amber-500" />
+              <div className="flex-1 min-w-0">
+                <h3 className="whitespace-nowrap font-extrabold text-[13.5px] md:text-[17px] bg-gradient-to-r from-emerald-400 via-teal-400 to-amber-500 bg-clip-text text-transparent">📒 ERP - Dukaan Software</h3>
+                <p className={`whitespace-nowrap truncate text-[9.5px] md:text-[11px] ${isDark ? "text-white/40" : "text-black/40"}`}>By Velora — Tumhari Dukaan Ki Nayi Bahi</p>
               </div>
-              <div className="ml-auto">
-                <span className="erp-badge inline-block text-[10px] font-black px-2.5 py-1 rounded-full bg-gradient-to-r from-emerald-500 to-amber-500 text-black">₹999/- per month</span>
+              <div className="ml-auto shrink-0">
+                <span className="erp-badge inline-block whitespace-nowrap text-[9px] md:text-[10px] font-black px-2 md:px-2.5 py-1 rounded-full bg-gradient-to-r from-emerald-500 to-amber-500 text-black">₹999/- per month</span>
               </div>
             </div>
 
